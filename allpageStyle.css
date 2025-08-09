@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+nav{
+    /* padding: 20px 0; */
+    background-color: #ffffff;
+    color: #000000;
+}
+.navBar{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    width: 100vw;
+    height: 65px;
+    position: sticky;
+    top: 0;
+    flex-direction: row;
+}
+.navCard
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navButton
+{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+#avatar{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    border: black 2px solid;
+    margin: 8px
+}
+#siteName{
+    height: 45px;
+}
+footer{
+    color: #ffffff;
+    background-color: #1D2D3C;
+    text-align: center;
+    width: 100vw;
+    height: 120px;
+
+}

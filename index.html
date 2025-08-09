@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>artworks</title>
+    <link rel="stylesheet" href="artwork.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="allpageStyle.css">
+    <script src="artWork.js"></script>
+
+</head>
+<body>
+    <nav class="navBar">
+        <div class="navCard">
+            <img id="avatar" src="images/avatar.jpg" alt="Avatar">
+            <img src="images/Wisai-TAD B.png" alt="Wisai-TAD" height="50px"
+            margin-top="10px">
+        </div>
+
+        <div class="navCard">
+            <a class="navButton" href="index.html">Home</a>
+            <a class="navButton" href="artworks.html">Artworks</a>
+            <a class="navButton" href="aboutme.html">About Me</a>
+        </div>
+    </nav>
+    
+    <header>
+        <h1>ART WORKS</h1>
+        <p>Here are some of my artworks</p>
+    </header>
+    
+    <main style="display: block;">
+        <section class="section">
+            <div  class="topic1">
+                <h2>Digital Paint</h2>
+                <p>Here is a My Digital Painting</p>
+            </div>
+            <div >
+                <div id="gallery">
+                    <button id="button Left" value="start"> left </button>
+                    
+                    <div class="img2D" id="imgs" style="background-image: url(images/2Dgallery/final\ v.jpg);" onclick="window.open('images/2Dgallery/final\ v.jpg')"></div>
+                    
+                    <div class="img2D" id="imgs" style="background-image: url(images/2Dgallery/handsome\ bg\ white.png);" onclick=fullImange()></div>
+                    <div class="img2D" id="imgs" style="background-image: url(images/2Dgallery/na\ pony\ 2.png);"></div>
+                    <div class="img2D" id="imgs" style="background-image: url(images/2Dgallery/pierce\ brosnan.jpg);"></div>
+                    <div class="img2D" id="imgs" style="background-image: url(images/2Dgallery/rolyat2\ full\ color\ n.png);"></div>
+                    <!--
+                    <img onclick="fullPic()" class="img2D" src="images/2Dgallery/final v.jpg">
+                    <img class="img2D" src="images/2Dgallery/handsome bg white.png">
+                    <img class="img2D" src="images/2Dgallery/na pony 2.png">
+                    <img class="img2D" src="images/2Dgallery/pierce brosnan.jpg">
+                    <img class="img2D" src="images/2Dgallery/practice 241201.jpg">
+                    <img class="img2D" src="images/2Dgallery/rolyat2 full color n.png">
+                    <img class="img2D" src="images/2Dgallery/sweater v5.png">
+                    -->
+                    <button id="button Right" value="end"> right </button>
+                    
+                </div>
+            </div>
+        </section>
+        <br>
+        <section class="section">
+            <div  class="topic1">
+                <h2>Design Works</h2>
+                <p>Here is a My Design Works</p>
+            </div>
+            
+
+        </section>
+        <br>
+        <section class="section">
+            <div  class="topic1">
+                <h2>3D Works</h2>
+                <p>Here is a My 3D Works</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
